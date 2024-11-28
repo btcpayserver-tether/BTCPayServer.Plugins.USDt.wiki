@@ -2,9 +2,9 @@
 
 ## Infrastructure
 
-### How can I set up a BTC Pay Server?
+### How can I set up a BTCPay Server?
 
-To set up a BTC Pay Server, you can follow the official [BTC Pay Server Deployment Guide](https://docs.btcpayserver.org/Deployment/). The guide provides detailed steps for installing and configuring your server, including various hosting options and best practices. If you're new to BTC Pay Server, this guide is a great starting point to get your server up and running.
+To set up a BTCPay Server, you can follow the official [BTCPay Server Deployment Guide](https://docs.btcpayserver.org/Deployment/). The guide provides detailed steps for installing and configuring your server, including various hosting options and best practices. If you're new to BTCPay Server, this guide is a great starting point to get your server up and running.
 
 ### Do I need to run a TRON node?
 
@@ -36,7 +36,7 @@ If you have tested other wallets, please share your findings with us to help imp
 
 ### How are payments monitored and confirmed?
 
-The plugin listens for incoming transactions using the configured JSON-RPC endpoint. Once a transaction is detected and validated on the TRON blockchain, the payment is marked as `processing` in the BTC Pay Server system. The plugin ensures accurate confirmations by monitoring blockchain data directly, and after confirmations, the payment is marked as `settled`. The number of confirmations will depend on your store speed policy and this [code](https://github.com/btcpayserver-tether/BTCPayServer.Plugins.USDt/blob/79dc27241df6706d8fa4745d70e592671fa21385/BTCPayServer.Plugins.USDt/Services/Payments/TronUSDtLikePaymentData.cs#L22).
+The plugin listens for incoming transactions using the configured JSON-RPC endpoint. Once a transaction is detected and validated on the TRON blockchain, the payment is marked as `processing` in the BTCPay Server system. The plugin ensures accurate confirmations by monitoring blockchain data directly, and after confirmations, the payment is marked as `settled`. The number of confirmations will depend on your store speed policy and this [code](https://github.com/btcpayserver-tether/BTCPayServer.Plugins.USDt/blob/79dc27241df6706d8fa4745d70e592671fa21385/BTCPayServer.Plugins.USDt/Services/Payments/TronUSDtLikePaymentData.cs#L22).
 
 ### What should I do if payments are not detected?
 
@@ -80,9 +80,9 @@ There are two primary ways to obtain more Energy on the TRON network:
 TRON's fee system is designed to be user-friendly, with low fees for most regular transactions. However, the fees can fluctuate based on network activity, especially during periods of congestion or when interacting with complex contracts.
 
 
-### Is the plugin compatible with BTC Pay Server's existing payment methods?
+### Is the plugin compatible with BTCPay Server's existing payment methods?
 
-Yes, the plugin can be used alongside BTC Pay Server's other supported payment methods, such as Bitcoin and Lightning. Each payment method operates independently, and customers can choose their preferred option at checkout.
+Yes, the plugin can be used alongside BTCPay Server's other supported payment methods, such as Bitcoin and Lightning. Each payment method operates independently, and customers can choose their preferred option at checkout.
 
 ### Can I use the plugin for other TRON-based tokens?
 
